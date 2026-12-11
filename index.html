@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ALL리뷰몽땅 · 상품 바로 구매 링크</title>
+<meta name="description" content="ALL리뷰몽땅 영상에 소개된 상품을 번호나 이름으로 찾아 바로 구매할 수 있는 링크 모음입니다.">
+<meta name="theme-color" content="#f5f6f8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ALL리뷰몽땅 · 상품 바로 구매 링크">
+<meta property="og:description" content="영상 속 번호나 상품명으로 검색해 보세요!">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6bff'/%3E%3Cpath d='M21 23h22l2.6 18.2A4.6 4.6 0 0 1 41 46H23a4.6 4.6 0 0 1-4.6-4.8z' fill='%23fff'/%3E%3Cpath d='M26 23a6 6 0 0 1 12 0' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="header">
+    <h1 class="brand">ALL리뷰몽땅</h1>
+    <p class="tagline">🔗 상품 바로 구매 링크<br><span class="tagline-sub">영상 속 번호나 이름으로 검색해 보세요!</span></p>
+    <a class="yt-btn" href="https://www.youtube.com/@%EB%A6%AC%EB%B7%B0%EB%AA%BD%EB%95%85-RM" target="_blank" rel="noopener noreferrer">
+      <svg class="yt-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z"/>
+        <path fill="#fff" d="M9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/>
+      </svg>
+      <span>유튜브 채널 바로가기</span>
+    </a>
+  </header>
+
+  <div class="toolbar">
+    <div class="search" role="search">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm4.8.3L20 22"/>
+      </svg>
+      <input id="q" type="search" inputmode="search" autocomplete="off" enterkeyhint="search"
+             placeholder="상품 번호 또는 상품명 검색 (예: 01, 발열조끼)"
+             aria-label="상품 번호 또는 상품명 검색">
+      <button id="clear" class="clear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+    </div>
+    <div id="chips" class="chips" role="group" aria-label="플랫폼 필터"></div>
+    <p id="count" class="count" aria-live="polite"></p>
+  </div>
+
+  <main id="list" class="list" aria-label="상품 목록"></main>
+
+  <footer class="footer">
+    <p>가격·재고·배송 조건은 판매처 사정에 따라 달라질 수 있습니다.<br>구매 전 상품 페이지에서 꼭 확인해 주세요.</p>
+    <p class="copy">ALL리뷰몽땅</p>
+  </footer>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
