@@ -73,6 +73,27 @@
     });
   }
 
+  function thumbEl(src) {
+    var thumb = document.createElement('span');
+    thumb.className = 'thumb';
+
+    var img = document.createElement('img');
+    img.src = src;
+    img.alt = '';
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    img.width = 56;
+    img.height = 56;
+    img.referrerPolicy = 'no-referrer';
+    /* 이미지를 못 불러오면 썸네일 자리를 아예 지워 번호 배지만 남긴다. */
+    img.addEventListener('error', function () {
+      if (thumb.parentNode) thumb.parentNode.removeChild(thumb);
+    });
+
+    thumb.appendChild(img);
+    return thumb;
+  }
+
   function cardEl(p) {
     var a = document.createElement('a');
     a.className = 'card';
@@ -80,10 +101,21 @@
     a.target = '_blank';
     a.rel = 'noopener noreferrer';
 
+    var lead = document.createElement('div');
+    lead.className = 'lead';
+
     var num = document.createElement('span');
     num.className = 'num';
     num.textContent = p.id;
-    a.appendChild(num);
+    lead.appendChild(num);
+
+    var thumbUrl = safeUrl(p.thumbnail);
+    if (thumbUrl) {
+      lead.appendChild(thumbEl(thumbUrl));
+      a.className = 'card has-thumb';
+    }
+
+    a.appendChild(lead);
 
     var body = document.createElement('div');
     body.className = 'body';
@@ -111,13 +143,13 @@
       meta.appendChild(memo);
     }
 
-    body.appendChild(meta);
-    a.appendChild(body);
-
     var buy = document.createElement('span');
     buy.className = 'buy';
     buy.textContent = '구매하기';
-    a.appendChild(buy);
+    meta.appendChild(buy);
+
+    body.appendChild(meta);
+    a.appendChild(body);
 
     return a;
   }
@@ -151,7 +183,7 @@
 
     var hint = document.createElement('span');
     hint.className = 'hint';
-    hint.textContent = '예: 01, 발열조끼';
+    hint.textContent = '예: 44, 옷걸이';
     box.appendChild(hint);
 
     return box;
@@ -209,7 +241,8 @@
               name: String(p.name),
               platform: p.platform ? String(p.platform) : '',
               memo: p.memo ? String(p.memo) : '',
-              url: p.url ? String(p.url) : ''
+              url: p.url ? String(p.url) : '',
+              thumbnail: p.thumbnail ? String(p.thumbnail) : ''
             };
           });
         loaded = true;

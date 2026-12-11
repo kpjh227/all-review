@@ -1,12 +1,401 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "products": [
     {
-      "id": "01",
-      "name": "21구역 USB 발열 조끼 (3단계 온도조절 · 출퇴근 필수템)",
+      "id": "44",
+      "name": "코멧 어깨 뿔 방지 논슬립 옷걸이 그레이 10개",
+      "platform": "쿠팡",
+      "memo": "",
+      "url": "https://link.coupang.com/a/eGEazWPaM0",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1637847795463933-0ef11fad-be64-4cde-8cd2-3d431be3c059.jpg",
+      "productId": "6643638905"
+    },
+    {
+      "id": "43",
+      "name": "에이덤스 차량용 대시보드 흡착 거치대 스마트폰 유리",
+      "platform": "쿠팡",
+      "memo": "",
+      "url": "https://link.coupang.com/a/eGDPceTzEa",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f39f/dd397a6cdf0d2cc176a0aa51c83128e01e63479aa90124790384b7458f64.jpg",
+      "productId": "7773380662"
+    },
+    {
+      "id": "42",
+      "name": "플렉튼 고탄력 손목보호대 2P 통기성",
+      "platform": "쿠팡",
+      "memo": "",
+      "url": "https://link.coupang.com/a/eGDodZGkDc",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1d56/58b57bdff72c5a645c27b55e773850e3924393e78cbb2cddbf8be3d14265.png",
+      "productId": "9205131733"
+    },
+    {
+      "id": "41",
+      "name": "딩동펫 고양이 낚시대 우드 깃털 장난감 세트",
+      "platform": "쿠팡",
+      "memo": "",
+      "url": "https://link.coupang.com/a/eGDwNLF60i",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8a0f/0ecad433db753a9bd4ed3c549f0aa2f6be3876f43749869fb2b007ed7013.jpg",
+      "productId": "8999179993"
+    },
+    {
+      "id": "40",
+      "name": "스미어티 프리미엄 500ML 실내디퓨저 유리병 2개 일랑일랑",
+      "platform": "쿠팡",
+      "memo": "",
+      "url": "https://link.coupang.com/a/eGDeUcTta8",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/6433/8257bfbbda7b8ea551e85243886510f890a2e7e2086bc1e560de80de7613.jpg",
+      "productId": "8493757692"
+    },
+    {
+      "id": "39",
+      "name": "HanilMedical 전기방석 HL-100 1인용",
+      "platform": "쿠팡",
+      "memo": "",
+      "url": "https://link.coupang.com/a/eGCs0z22nI",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/67369238113149-c3d7886b-affb-40c0-8e3d-9fffdfaa1d0d.jpg",
+      "productId": "7415456989"
+    },
+    {
+      "id": "38",
+      "name": "스위스마운틴 성산 차박텐트 연장타프",
+      "platform": "쿠팡",
+      "memo": "",
+      "url": "https://link.coupang.com/a/eGBV2F98sS",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/5329597895286-1aa88597-3363-4f61-9966-fb09405b0530.jpg",
+      "productId": "8957272468"
+    },
+    {
+      "id": "37",
+      "name": "나이키 킬샷2 레더 운동화 네이비 남녀 커플 단화",
+      "platform": "쿠팡",
+      "memo": "",
+      "url": "https://link.coupang.com/a/c4t43j",
+      "thumbnail": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/46b1/63782ee853eae85f825643dfa3a1cc03ebf635c6028ee93db7e40c0eb878.png",
+      "productId": "8693757944"
+    },
+    {
+      "id": "36",
+      "name": "Liboer 고속 충전 휴대용 보조배터리 LED 디스플레이 Compact Powerbank",
       "platform": "알리익스프레스",
-      "memo": "Choice 특가 약 9,300원대 · 보조배터리 별도 · 한 치수 크게 추천",
-      "url": "https://ko.aliexpress.com/item/1005007557856947.html"
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c40DiVib",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S2e2e09800f88441a97e047bdccaf9868Y.jpg_220x220q75.jpg_.avif",
+      "productId": "1005006639731485"
+    },
+    {
+      "id": "35",
+      "name": "샌디스크 울트라 마이크로 SD 카드 128GB 64GB 32GB 256GB",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c3z55e3t",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/Sfc269faa47494dd29a0fe2bfaf1e9c04z.jpg_220x220q75.jpg_.avif",
+      "productId": "1005006996116031"
+    },
+    {
+      "id": "34",
+      "name": "휴대용 외장하드 1TB USB 3.0 노트북 PS5 PS4용",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c3q4SkwR",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S31369d2946b14127b0c8505c8d90bae11.jpg_220x220q75.jpg_.avif",
+      "productId": "1005006078763505"
+    },
+    {
+      "id": "33",
+      "name": "Xiaomi Mi 라우터 BE7000 트라이밴드 WiFi 리피터 1GB",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c4nIaBjN",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/Sad172a770d84487f81bd26b29c2a6615Y.jpg_220x220q75.jpg_.avif",
+      "productId": "1005006795347771"
+    },
+    {
+      "id": "32",
+      "name": "WiFi 비디오 초인종 1080P Tuya 무선 카메라 방수",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c4PJGNDp",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S20e1a5d7dfc64b019c452fac25b0b3d0x.jpg_220x220q75.jpg_.avif",
+      "productId": "1005007573468799"
+    },
+    {
+      "id": "31",
+      "name": "샤오미 스마트 홈 보안 카메라 Mi PTZ 2K 1296P AI 감지",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c2RUu19t",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S6b1df57986d54f86b75aa804f801fa190.png_220x220.png_.avif",
+      "productId": "1005006058715326"
+    },
+    {
+      "id": "30",
+      "name": "BORUIDAPLS Matter 스마트 파워 스트립 EU 플러그 220V 16A",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c3Sw0gTD",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S63e82189c35146a28fc88d5e21a7c0a8P.jpg_220x220q75.jpg_.avif",
+      "productId": "1005007816001203"
+    },
+    {
+      "id": "29",
+      "name": "Tuya 스마트 WiFi 조명 24W RGB 원형 침실 APP 제어",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c2zTKdUJ",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/A4b83c776bc5d430b83581be68587151dO.jpg_220x220q75.jpg_.avif",
+      "productId": "1005006907007557"
+    },
+    {
+      "id": "28",
+      "name": "현대 럭셔리 플로어 램프 키 큰 스탠딩램프 패브릭 갓",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c4c8Sx5p",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S90de6ab98f8f47f3bec8b1e43877b108x.jpg_220x220q75.jpg_.avif",
+      "productId": "1005009092317655"
+    },
+    {
+      "id": "27",
+      "name": "크리스탈 테이블 램프 현대식 따뜻한 로맨틱 인테리어",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c4tHCA55",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/Sbfbc2fc72bf74c3d92ec42b2f1e8f259A.jpg_220x220q75.jpg_.avif",
+      "productId": "1005004091760995"
+    },
+    {
+      "id": "26",
+      "name": "LED 갤럭시 프로젝터 무드등 리모컨 USB 전원",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c3Tgnt7N",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/Sc1c2264b3b3d4b909e666241be4a6544B.png_220x220.png_.avif",
+      "productId": "1005009303983398"
+    },
+    {
+      "id": "25",
+      "name": "한일 미니온풍기 PTC 전기히터 HEF-101MINI 캠핑용",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c4lG6Vhh",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/A6c390887ede445f48881ae918bc71e9bM.jpg_220x220q75.jpg_.avif",
+      "productId": "1005006742347811"
+    },
+    {
+      "id": "24",
+      "name": "샤오미 자동차 히터 12V 150W 휴대용 난방기",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c3EIt4qJ",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/Sb10feadeef9e499fb98d0db39e22de36y.png_220x220.png_.avif",
+      "productId": "1005008339484526"
+    },
+    {
+      "id": "23",
+      "name": "휴대용 5000mAh 팬 90° LED 디지털 디스플레이 접이식 미니 에어컨",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c3eewa4b",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S62ad23c61fdc4a29bfa6375692958f53L.jpg_220x220q75.jpg_.avif",
+      "productId": "1005007218488600"
+    },
+    {
+      "id": "22",
+      "name": "Xiaomi 미니 공기 청정기 HEPA 필터 음이온 기술",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c3ur4bvp",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/Sa5aef68a829844d3852fdf7608fffa30w.jpg_220x220q75.jpg_.avif",
+      "productId": "1005009725053182"
+    },
+    {
+      "id": "21",
+      "name": "휴대용 스팀 다리미 의류 스티머 여행용 다림질 기계",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c3XmoJST",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S10e0a845b2414385b69c0ba9fe375ed9o.png_220x220.png_.avif",
+      "productId": "1005009489500334"
+    },
+    {
+      "id": "20",
+      "name": "휴대용 컴팩트 전기 건조기 접이식 의류 건조기",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c3pvDPZD",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S961f57f2af6147d6b762b80baf4aef99u.png_220x220.png_.avif",
+      "productId": "1005008250654381"
+    },
+    {
+      "id": "19",
+      "name": "소형 자동 식기 세척기 설치 무료 안티 바이러스 살균",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c31muADH",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S4d12aea6ed0949e6a7b79217eb0f7872A.jpg_220x220q75.jpg_.avif",
+      "productId": "1005008593148180"
+    },
+    {
+      "id": "18",
+      "name": "BioloMix 주방 푸드 믹서 1200W 6L 저소음 모터 블렌더",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c4EgzIVH",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S88a514b7c9fb4fcb8b5502ea92d4e7eaN.jpg_220x220q75.jpg_.avif",
+      "productId": "1005004242370961"
+    },
+    {
+      "id": "17",
+      "name": "BioloMix 핸드 스틱 블렌더 1200W 모델 색상 스테인레스 스틸",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c3O9SL9H",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/Sb28137858e9e419280ef0458f102cd66y.jpg_220x220q75.jpg_.avif",
+      "productId": "1005005424183387"
+    },
+    {
+      "id": "16",
+      "name": "다기능 샌드위치 메이커 전기 팬 주방 아침 식사 기계",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c4UZlfwr",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S256f4223e7c048098417d408b186823aM.jpg_220x220q75.jpg_.avif",
+      "productId": "1005007497944874"
+    },
+    {
+      "id": "15",
+      "name": "TIMEMORE CHESTNUT S3 수동 커피 그라인더 바닐라",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c2vkiXKR",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S7987d39d9cc84970ad15a0ca1b3f5d62A.jpg_220x220q75.jpg_.avif",
+      "productId": "1005006834938662"
+    },
+    {
+      "id": "14",
+      "name": "전기 테이블 탑 그릴 바베큐 1300W 정원 캠핑 요리",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c4sXSOFH",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/H31f11ff8236a4cf699d71a57a8e93e69M.jpg_220x220q75.jpg_.avif",
+      "productId": "1005002821458480"
+    },
+    {
+      "id": "13",
+      "name": "전기 구즈넥 주전자 900ML 온도 조절 커피 포트 110v/220v",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c4LD4R1l",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S04253a0da26a4916b8c19fb8557b5b3bu.jpg_220x220q75.jpg_.avif",
+      "productId": "1005007128139480"
+    },
+    {
+      "id": "12",
+      "name": "여행 커피 액세서리 세트 10조각 PU 가방 포함",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c2yu7627",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S68d89e5aeab645eda3269d21f0f29af4D.jpg_220x220q75.jpg_.avif",
+      "productId": "1005006914025313"
+    },
+    {
+      "id": "11",
+      "name": "HiBREW 멀티 캡슐 커피 머신 H2B 20Bar 핫/콜드 카푸치노",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c40fUpFt",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S77595992bbd3461889f7570c79cb9b78T.jpg_220x220q75.jpg_.avif",
+      "productId": "1005004082960070"
+    },
+    {
+      "id": "10",
+      "name": "오메서 스테인리스 토스터 2슬라이스 터치스크린 스틸",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c3t5Z0sR",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S5503411e535c41c8b6cc47e4cdc11507n.jpeg_220x220q75.jpeg_.avif",
+      "productId": "1005009156783226"
+    },
+    {
+      "id": "09",
+      "name": "멀티 쿠커 비 스틱 조리기구 220V EU 용",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c39rMhSf",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/Sb6a884ec4f6948b2a028d537238e5b42R.jpg_220x220q75.jpg_.avif",
+      "productId": "1005007456559442"
+    },
+    {
+      "id": "08",
+      "name": "더블 버킷 스핀 걸레 세트 극세사 헤드 재사용 가능",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c4qGcclD",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S47f39f0e757548cdb7c2527e99054adcP.jpg_220x220q75.jpg_.avif",
+      "productId": "1005008322129540"
+    },
+    {
+      "id": "07",
+      "name": "SZUK 미니 무선 청소기 차량용 핸디 모델 강력 흡입 985000Pa",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c3lBKEF9",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/A4fd5c5a8ff424eeba282fa516f167e01p.jpg_220x220q75.jpg_.avif",
+      "productId": "1005008129594453"
+    },
+    {
+      "id": "06",
+      "name": "무선 휴대용 진공 청소기 모델명 없음 색상 없음",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c4eG5zHv",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S2d80dbe21264403ea99870bc1fd3518cx.jpg_220x220q75.jpg_.avif",
+      "productId": "1005007713001659"
+    },
+    {
+      "id": "05",
+      "name": "메모리폼 자궁경부 베개 나비 모양 목 보호",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c43NpIXv",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/Sa5a894ca39d44b52b1b3b4d1067ba953f.jpg_220x220q75.jpg_.avif",
+      "productId": "1005008083227045"
+    },
+    {
+      "id": "04",
+      "name": "충전식 LED 전술 손전등 야외 캠핑 낚시용 알루미늄 합금",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_c4ocnvur",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S3cd332a1823948e4aafa1af029e55c54g.jpg_220x220q75.jpg_.avif",
+      "productId": "1005008464121103"
+    },
+    {
+      "id": "03",
+      "name": "벚꽃 패턴 샤워 커튼 세트 및 욕실 매트 4피스",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_oopp82B",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/S23668dd9c9324dbd9e0e1bf88b6e7e91z.jpg_220x220q75.jpg_.avif",
+      "productId": "1005009504995872"
+    },
+    {
+      "id": "02",
+      "name": "여성 슬리밍 라운드 넥 티셔츠 한국 스타일 봄 여름 탑",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_oC2EeSQ",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/Sbeee9af5ccc24de8bc0cfbe9b263426f6.jpg_220x220q75.jpg_.avif",
+      "productId": "1005008593133208"
+    },
+    {
+      "id": "01",
+      "name": "반자동 미니 세탁기 어린이 신발 속옷 양말 세탁",
+      "platform": "알리익스프레스",
+      "memo": "",
+      "url": "https://s.click.aliexpress.com/e/_opZCnSu",
+      "thumbnail": "https://ae-pic-a1.aliexpress-media.com/kf/Se2f02b0359b84725ab9f748055089574V.jpg_220x220q75.jpg_.avif",
+      "productId": "1005008557399871"
     }
   ]
 }

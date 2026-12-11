@@ -224,14 +224,14 @@ body{
 
 .card{
   display:grid;
-  grid-template-columns:42px minmax(0,1fr) auto;
+  grid-template-columns:auto minmax(0,1fr);
   grid-template-areas:
-    "num name buy"
-    "meta meta meta";
+    "lead name"
+    "meta meta";
   align-items:center;
   column-gap:11px;
   row-gap:8px;
-  padding:13px 14px;
+  padding:11px 12px;
   background:var(--card);
   border:1px solid var(--line);
   border-radius:var(--radius);
@@ -247,15 +247,23 @@ body{
   border-color:#dbe2ee;
 }
 
+.lead{
+  grid-area:lead;
+  display:flex;
+  align-items:center;
+  gap:9px;
+  min-width:0;
+}
+
 .num{
-  grid-area:num;
-  width:42px;
-  height:42px;
-  border-radius:12px;
+  flex:0 0 auto;
+  width:38px;
+  height:38px;
+  border-radius:11px;
   background:linear-gradient(160deg,#eaf1ff,#dde9ff);
   border:1px solid #d3e1ff;
   color:#2f6bff;
-  font-size:15px;
+  font-size:14px;
   font-weight:800;
   letter-spacing:-.5px;
   display:grid;
@@ -263,13 +271,32 @@ body{
   font-variant-numeric:tabular-nums;
 }
 
+.thumb{
+  flex:0 0 auto;
+  width:56px;
+  height:56px;
+  border-radius:12px;
+  overflow:hidden;
+  background:#f1f3f7;
+  border:1px solid var(--line);
+}
+
+.thumb img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  background:#f1f3f7;
+}
+
 .body{display:contents;}
 
 .name{
   grid-area:name;
   margin:0;
-  font-size:14.5px;
+  font-size:14px;
   font-weight:700;
+  line-height:1.4;
   letter-spacing:-.2px;
   color:#15181d;
   word-break:keep-all;
@@ -282,9 +309,10 @@ body{
 .meta{
   grid-area:meta;
   display:flex;
-  align-items:flex-start;
+  align-items:center;
   gap:7px;
   margin:0;
+  min-width:0;
 }
 
 .pf{
@@ -294,7 +322,6 @@ body{
   padding:2.5px 7px;
   border-radius:6px;
   letter-spacing:-.1px;
-  margin-top:1px;
 }
 
 .pf[data-p="알리익스프레스"]{background:#fff1ea;color:#e2540f;}
@@ -314,16 +341,22 @@ body{
 }
 
 .buy{
-  grid-area:buy;
-  align-self:center;
+  flex:0 0 auto;
+  margin-left:auto;
   background:var(--accent);
   color:#fff;
-  font-size:12.5px;
+  font-size:11.5px;
   font-weight:700;
-  padding:9px 13px;
-  border-radius:10px;
+  padding:7px 11px;
+  border-radius:9px;
   box-shadow:0 2px 6px rgba(47,107,255,.24);
   white-space:nowrap;
+}
+
+/* 카드에 썸네일이 없으면 목록 간격을 조금 더 조밀하게 */
+.list .card:not(.has-thumb){
+  padding-top:12px;
+  padding-bottom:12px;
 }
 
 /* ---------- states ---------- */
