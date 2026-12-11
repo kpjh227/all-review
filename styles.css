@@ -227,10 +227,10 @@ body{
   grid-template-columns:auto minmax(0,1fr);
   grid-template-areas:
     "lead name"
-    "meta meta";
+    "lead meta";
   align-items:center;
   column-gap:11px;
-  row-gap:8px;
+  row-gap:6px;
   padding:11px 12px;
   background:var(--card);
   border:1px solid var(--line);
